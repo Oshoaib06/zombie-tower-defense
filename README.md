@@ -6,6 +6,32 @@ upgrade them along two paths and unlock cooldown abilities. Survive 40 waves to 
 is a boss, and clearing it moves you to a new map. Every map is designed by a built-in AI agent,
 so each run is different.
 
+## Gameplay
+
+**[▶ Watch the full gameplay tour](docs/media/gameplay.mp4)** (3 min 46 s, no sound): all towers,
+upgrades, abilities, bosses, three maps, 2x speed, auto-continue, menus and day/night. The F1
+debug panel was used to add money, spawn zombies and skip ahead.
+
+**Placing towers.** Zombies walk from the green entrance to the red exit gate.
+
+![Placing towers and sending the first wave](docs/media/towers.gif)
+
+**Upgrades** change how the troops look.
+
+![Close-up of upgraded troops](docs/media/upgrades.gif)
+
+**A new AI-designed map** every 10 waves.
+
+![Moving from a meadow map to a volcanic map](docs/media/new-map.gif)
+
+**Boss fight** with tower abilities.
+
+![Abilities used against a boss](docs/media/boss-fight.gif)
+
+**Defeat.** The gate loses HP and falls.
+
+![The gate collapsing](docs/media/gate-falls.gif)
+
 ## The AI map agent
 
 [`game/MapAgent.cpp`](src/game/MapAgent.cpp) is a goal-driven agent that runs locally (no network,
