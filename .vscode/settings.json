@@ -1,0 +1,12 @@
+{
+    // CMake isn't on PATH on this machine; use the copy bundled with Visual Studio.
+    "cmake.cmakePath": "D:/vs/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe",
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    // CMake Tools doesn't recognize Visual Studio 2026 yet and falls back to the
+    // 2022 generator, which fails. Force the correct one.
+    "cmake.generator": "Visual Studio 18 2026",
+    "cmake.configureOnOpen": true,
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    // Code Runner compiles single files and can't build this project; hide its Run button.
+    "code-runner.showRunIconInEditorTitleMenu": false
+}

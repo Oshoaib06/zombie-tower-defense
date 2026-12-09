@@ -1,0 +1,14 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            // Builds the project through CMake Tools (same as the status-bar Build button).
+            "label": "CMake: build",
+            "type": "cmake",
+            "command": "build",
+            "targets": ["ZombieTD"],
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": ["$msCompile"]
+        }
+    ]
+}
